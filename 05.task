@@ -1,0 +1,5 @@
+Inside examples/swagger_api/run_server.py:
+
+- Load petstore.yaml (Swagger Petstore).
+- Start RestMCP server with this spec.
+- Print message "Swagger Petstore RestMCP server running".

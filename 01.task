@@ -1,0 +1,9 @@
+Create a Python project called "rest-mcp".
+
+- Use pyproject.toml with setuptools.
+- Add rest_mcp/ package folder.
+- Add examples/ (for OpenAPI, Swagger, user YAML).
+- Add agents/ (for Ollama MCP Agent integration).
+- Add tests/ folder.
+- Add README.md with placeholder content.
+- Add .gitignore for Python.

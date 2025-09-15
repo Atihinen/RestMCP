@@ -1,0 +1,5 @@
+Inside examples/openai_rest_api/run_server.py:
+
+- Load openai.yaml spec.
+- Start RestMCP server with this spec.
+- Print message "OpenAI RestMCP server running".

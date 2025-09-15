@@ -1,0 +1,5 @@
+Inside examples/rest_api_example/run_server.py:
+
+- Load example.yaml.
+- Start RestMCP server with this config.
+- Print message "User-provided RestMCP server running".

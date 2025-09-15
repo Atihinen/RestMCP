@@ -1,0 +1,8 @@
+Inside rest_mcp/server.py implement:
+
+- A class RestMCP that loads an API spec (OpenAPI, Swagger, or user YAML).
+- Parses endpoints into MCP tools.
+- Each tool should map to an HTTP request via requests library.
+- Register tools with mcp.server.Server.
+- When tool is invoked, build the HTTP request (path params, query params, body).
+- Return JSON response as ToolResponse.

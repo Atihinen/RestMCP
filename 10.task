@@ -1,0 +1,6 @@
+Inside tests/test_rest_mcp.py:
+
+- Write tests that load example.yaml with RestMCP.
+- Test that tools list includes get_post and create_post.
+- Mock requests to return sample JSON.
+- Assert tool invocation returns expected JSON response.

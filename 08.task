@@ -1,0 +1,14 @@
+Inside agents/ollama_mcp_agent/config.json define MCP server:
+
+{
+  "mcpServers": {
+    "RestMCP": {
+      "command": "python",
+      "args": [
+        "-m",
+        "rest_mcp.server",
+        "examples/rest_api_example/example.yaml"
+      ]
+    }
+  }
+}

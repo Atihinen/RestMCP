@@ -1,0 +1,6 @@
+Inside rest_mcp/utils.py implement helper functions:
+
+- load_spec(file_path): load YAML/JSON OpenAPI, Swagger, or custom config.
+- detect_spec_type(spec): return "openapi", "swagger", or "custom".
+- normalize_spec(spec): convert spec into unified internal format with:
+  base_url, endpoints[], each endpoint has name, method, path, params, body_schema.

@@ -1,0 +1,19 @@
+Inside examples/rest_api_example/example.yaml define:
+
+base_url: "https://jsonplaceholder.typicode.com"
+endpoints:
+  - name: get_post
+    method: GET
+    path: "/posts/{id}"
+    params:
+      - name: id
+        in: path
+        required: true
+        type: integer
+  - name: create_post
+    method: POST
+    path: "/posts"
+    body_schema:
+      title: string
+      body: string
+      userId: integer

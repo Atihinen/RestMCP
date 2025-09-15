@@ -1,0 +1,6 @@
+Update README.md:
+
+- Explain how to run RestMCP with OpenAPI, Swagger, or user YAML.
+- Explain how to run Ollama MCP Agent with config.json.
+- Example query: "Get post 1 from jsonplaceholder".
+- Show expected JSON response.
